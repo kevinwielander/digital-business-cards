@@ -33,9 +33,9 @@ export default function TemplateCard({ name, config, previewData, badge, onClick
                 )}
             </div>
             <p className="text-sm text-zinc-500">
-                {config.width} x {config.height}
-                {isPortrait ? " · Portrait" : " · Landscape"}
-                {config.elements && ` · ${config.elements.length} elements`}
+                <span>{config.width} x {config.height}</span>
+                <span>{isPortrait ? " · Portrait" : " · Landscape"}</span>
+                {config.elements && <span>{` · ${config.elements.length} elements`}</span>}
             </p>
             {action && <div className="mt-3">{action}</div>}
         </div>

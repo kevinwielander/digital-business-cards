@@ -45,9 +45,11 @@ export default function RootLayout({
     return (
         <html
             lang="en"
+            translate="no"
             className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
         >
             <head>
+                <meta name="google" content="notranslate" />
                 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
             </head>
             <body className="flex min-h-full flex-col" style={{ fontFamily: "'Manrope', var(--font-geist-sans), system-ui, sans-serif" }}>
