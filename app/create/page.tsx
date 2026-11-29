@@ -550,7 +550,7 @@ function StepIndicator({ active, done, label, onClick }: { active: boolean; done
             } ${clickable ? "hover:underline" : ""}`}
         >
             {done && <span className="mr-1">✓</span>}
-            {label}
+            <span>{label}</span>
         </button>
     );
 }

@@ -14,7 +14,7 @@ export default function GlobalError({
     }, [error]);
 
     return (
-        <html>
+        <html translate="no">
             <body>
                 <NextError statusCode={0} />
             </body>
